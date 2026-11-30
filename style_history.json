@@ -1700,5 +1700,28 @@
         "color": "Black"
       }
     }
+  },
+  {
+    "date": "2026-11-30",
+    "ootd": {
+      "top": {
+        "id": "th-regular-fit-stretch-pine-multi-16.5-3637",
+        "brand": "Tommy Hilfiger",
+        "name": "Regular Fit Wrinkle Resistant Stretch Dress Shirt",
+        "color": "Pine Multi"
+      },
+      "bottom": {
+        "id": "flex-slim-light-gray",
+        "brand": "Unknown",
+        "name": "Slim Built-In Flex Five-Pocket Pants",
+        "color": "Light Gray"
+      },
+      "belt": {
+        "id": "bb-the-buckley-belt-brown",
+        "brand": "Buckley Belts",
+        "name": "The Buckley Belt",
+        "color": "Brown"
+      }
+    }
   }
 ]
