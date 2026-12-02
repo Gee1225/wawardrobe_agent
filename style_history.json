@@ -1723,5 +1723,28 @@
         "color": "Brown"
       }
     }
+  },
+  {
+    "date": "2026-12-01",
+    "ootd": {
+      "top": {
+        "id": "josbank-pima-lightblue",
+        "brand": "Jos. A. Bank",
+        "name": "Tailored Fit Pima Cotton 1/4 Zip",
+        "color": "Light Blue"
+      },
+      "bottom": {
+        "id": "ct-trc0296tpe",
+        "brand": "Charles Tyrwhitt",
+        "name": "Casual Stretch Chinos",
+        "color": "Taupe"
+      },
+      "belt": {
+        "id": "bb-the-buckley-belt-cognac",
+        "brand": "Buckley Belts",
+        "name": "The Buckley Belt",
+        "color": "Cognac"
+      }
+    }
   }
 ]
