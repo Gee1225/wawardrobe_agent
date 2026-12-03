@@ -1746,5 +1746,51 @@
         "color": "Cognac"
       }
     }
+  },
+  {
+    "date": "2026-12-02",
+    "ootd": {
+      "top": {
+        "id": "th-tailored-multi-plaid-6tf0",
+        "brand": "Tommy Hilfiger",
+        "name": "Tailored Fit Multi Plaid Button Up Shirt",
+        "color": "Multi Plaid"
+      },
+      "bottom": {
+        "id": "ct-trc0290afb-34-32",
+        "brand": "Charles Tyrwhitt",
+        "name": "Casual Stretch Chinos",
+        "color": "Airforce Blue"
+      },
+      "belt": {
+        "id": "buckley-belt-brown",
+        "brand": "Buckley Belts",
+        "name": "The Buckley Belt",
+        "color": "Brown"
+      }
+    }
+  },
+  {
+    "date": "2026-12-03",
+    "ootd": {
+      "top": {
+        "id": "jcrew-quilted-slate",
+        "brand": "J.Crew Factory",
+        "name": "Quilted Quarter-Zip Pullover",
+        "color": "Heather Slate (Gray-Blue)"
+      },
+      "bottom": {
+        "id": "ct-trc0270stn-32-34",
+        "brand": "Charles Tyrwhitt",
+        "name": "Ultimate Non-Iron Chinos",
+        "color": "Stone"
+      },
+      "belt": {
+        "id": "buckley-belt-cognac",
+        "brand": "Buckley Belts",
+        "name": "The Buckley Belt",
+        "color": "Cognac"
+      }
+    }
   }
 ]
