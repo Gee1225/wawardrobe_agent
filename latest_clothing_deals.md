@@ -1,24 +1,44 @@
-# Evening Deal Hunter: Tailored Professional Sales & Picks
+# Evening Deal Hunter: Handpicked Sales & Style Matches
 
-Good evening! Based on your size profile (**Tops: L/M, Bottoms: 32–34W x 32–34L**) and preference for **jewel tones (emerald, sapphire, ruby)**, **warm earth tones**, and **high contrast**, I’ve curated top tailored deals and event picks from your favorite brands.
+Good evening! As your personal deal hunter, I've curated the top current sale picks from **J.Crew, Banana Republic, Theory, and Suitsupply**. 
 
----
+Looking across your closet, you have an excellent foundation of everyday dress shirts (Charles Tyrwhitt, Jos. A. Bank) and core chinos. However, your tailored clothing and layering pieces are prime for an upgrade—specifically leaning into your signature **rich jewel tones (emerald, sapphire, ruby)** and **warm earth tones (tobacco, cognac)** with high contrast.
 
-### 1. Suitsupply — Havana Fit Italian Hopsack Wool Blazer (Deep Emerald / Sapphire)
-* **Details / Price**: **$499** (Core Tailoring & Seasonal Outlet Drops)
-* **Link**: [Suitsupply Men's Blazers](https://suitsupply.com/en-us/men/blazers/havana)
-* **Styling Insight**: Your current wardrobe has a strong foundation of business casual button-downs (Charles Tyrwhitt, Jos. A. Bank) and chinos, but lacks a unstructured, elevated sport coat. The **Havana Fit** offers natural shoulders and a trim silhouette in size **40L / 42R (equivalent to L/M)**. Opting for a rich **Emerald Green** or **Deep Sapphire** Italian wool instantly brings jewel-tone sophistication to your wardrobe, layering perfectly over your white CT dress shirts or beige Jacquard sweater.
+Here are tonight's top 3 tailored deals matching your **Top size L/M** and **Bottom size 32-34W / 32-34L**.
 
 ---
 
-### 2. J.Crew — Ludlow Structured Suit Jacket & Essential Merino Knit (Deep Ruby / Forest Emerald)
-* **Details / Price**: **30%–40% Off Select Professional Styles** (Promo codes apply at checkout; Knitwear starting at **$89**, Jackets from **$228**)
-* **Link**: [J.Crew Men's Sale & Tailoring](https://www.jcrew.com/r/sale/men)
-* **Styling Insight**: J.Crew’s iconic **Ludlow fit** is built for high-contrast professional layering. A sweater in **Deep Ruby** or **Forest Emerald** in size **L** adds vibrant jewel-tone warmth when layered under a navy jacket or worn solo over your CT white dress shirt (`thomas-stone-white` / `galaxy-white`). It creates a striking visual contrast against your taupe (`ct-trc0279tpe`) or light gray chinos.
+### 1. Suitsupply — Havana Fit Wool Blazer in Sapphire Blue
+* **Brand & Item**: Suitsupply Havana Fit Italian Wool Blazer (Sapphire Blue)
+* **Details**: Premium Pure Italian Wool, Unstructured / Natural Shoulder | Mid-tier luxury tailoring option starting around $498 (core collection value pricing).
+* **Link**: [Shop Suitsupply Jackets & Blazers](https://suitsupply.com/en-us/men/jackets/havana)
+* **Styling Insight**:
+  * **Size Match**: Fits your L/M top profile perfectly in a 40R/42R.
+  * **Color & Contrast**: The deep **sapphire blue** hits your jewel tone preference effortlessly and creates striking high contrast when layered over your existing *Thomas Stone White* (`thomas-stone-white`) or *Charles Tyrwhitt Lilac* (`ct-foa0015llc`) dress shirts.
+  * **Closet Synergy**: Pairs seamlessly with your *Charles Tyrwhitt Taupe Chinos* (`ct-trc0279tpe-34-32`) and your *Cognac Buckley Belt* (`bb-the-buckley-belt-cognac`).
 
 ---
 
-### 3. Banana Republic — Signature Italian Wool Trousers & Tailored Blazers
-* **Details / Price**: **Up to 40% Off Sale & Event Styles** (Trousers from **$79**, Blazers from **$180**)
-* **Link**: [Banana Republic Men's Sale](https://bananarepublic.gap.com/browse/category.do?cid=26219)
-* **Styling Insight**: Banana Republic excels in rich, warm earth tones (Cognac, Olive, Rich Espresso) and deep navy/sapphire hues. Grabbing a pair of **Italian Wool Dress Trousers in 34x32 or 32x34** elevates your lower-half options beyond casual chinos. They coordinate seamlessly with your **Cognac Buckley Belt** and provide a polished, office-ready foundation for your existing pink and lilac dress shirts.
+### 2. J.Crew — Heritage Cashmere Crewneck Sweater in Emerald or Ruby
+* **Brand & Item**: J.Crew Men's Heritage Cashmere Crewneck
+* **Details**: 100% Cashmere | Currently featured in J.Crew's Sale Event (Take up to 40-50% off select styles with current promo code).
+* **Link**: [Shop J.Crew Men's Sweaters Sale](https://www.jcrew.com/c/mens/categories/clothing/sweaters)
+* **Styling Insight**:
+  * **Size Match**: Medium/Large for a polished, office-ready slim fit.
+  * **Color & Contrast**: Offered in deep **emerald green** and **rich ruby**, filling a crucial sweater gap in your closet (which currently leans heavily on lighter neutrals like beige and slate).
+  * **Closet Synergy**: Wear this over your *Charles Tyrwhitt White & Red Print Shirt* (`ct-scs0115pnk`) or *Habit Checked Blue/White Shirt* (`habit-checked-blue-white`) with your *Lee Black Pants* (`lee-black-pants`) for a sharp, high-contrast business casual look.
+
+---
+
+### 3. Banana Republic — Signature Italian Wool Suit Jacket in Warm Tobacco
+* **Brand & Item**: Banana Republic Italian Wool Tailored Blazer / Suit Jacket
+* **Details**: Super 110s Italian Wool | Up to 40% off during BR's seasonal promotional event.
+* **Link**: [Shop Banana Republic Men's Blazers & Suit Jackets](https://bananarepublic.gap.com/browse/category.do?cid=32658)
+* **Styling Insight**:
+  * **Size Match**: Size 40R / 42R (Tops L/M).
+  * **Color & Contrast**: The **warm tobacco/chestnut** shade brings in the rich, warm earth tone palette you favor, offering a sophisticated alternative to standard navy blazers.
+  * **Closet Synergy**: Pulls together your *Charles Tyrwhitt Navy Chinos* (`ct-trc0291nav`) or *Dark Gray Flex Pants* (`flex-slim-dark-gray`) alongside your *Brown Buckley Belt* (`buckley-belt-brown`).
+
+---
+
+*Tip: Standard promotional pricing at J.Crew and Banana Republic updates nightly. If you'd like me to track specific size restocks for any item, let me know!*
