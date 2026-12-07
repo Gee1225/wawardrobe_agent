@@ -13,6 +13,12 @@ from zoneinfo import ZoneInfo
 WORKSPACE_DIR = os.environ.get("WORKSPACE_DIR") or os.path.dirname(os.path.abspath(__file__))
 JOBS_FILE = os.path.join(WORKSPACE_DIR, "jobs.json")
 STATE_FILE = os.path.join(WORKSPACE_DIR, "scheduler_state.json")
+TIMEZONE = ZoneInfo("America/Chicago")
+WINTER_MONTHS = {12, 1, 2}  # Dec, Jan, Feb: daily wear includes a jacket, so weather is excluded
+
+def is_winter_month(dt=None):
+    current_dt = dt or datetime.now(TIMEZONE)
+    return current_dt.month in WINTER_MONTHS
 
 # For credentials, search current workspace first, then fall back to parent directory if running locally
 def find_config_file(filename):
@@ -507,22 +513,26 @@ def draw_ootd_card(weather_str, top, bottom, belt, output_path):
         font_sub = get_font(20)
         draw.text((50, 100), "Styled by Gee", fill="#8E8E93", font=font_sub)
         
-        # Weather Box
-        draw.rounded_rectangle([50, 150, 750, 240], radius=15, fill="#1C1C24", outline="#2C2C35", width=2)
-        font_weather = get_font(22)
-        # Clean weather string of emojis for drawing
-        clean_weather = weather_str.replace("🌤️", "").replace("☀️", "").replace("🌧️", "").replace("❄️", "").replace("☁️", "").strip()
-        draw.text((70, 175), f"Weather: {clean_weather}", fill="#FFFFFF", font=font_weather)
+        if weather_str:
+            # Weather Box
+            draw.rounded_rectangle([50, 150, 750, 240], radius=15, fill="#1C1C24", outline="#2C2C35", width=2)
+            font_weather = get_font(22)
+            # Clean weather string of emojis for drawing
+            clean_weather = weather_str.replace("🌤️", "").replace("☀️", "").replace("🌧️", "").replace("❄️", "").replace("☁️", "").strip()
+            draw.text((70, 175), f"Weather: {clean_weather}", fill="#FFFFFF", font=font_weather)
+            section_y = 280
+            y_offset = 340
+        else:
+            section_y = 170
+            y_offset = 230
         
         # Outfit Section Title
         font_section = get_font(28)
-        draw.text((50, 280), "TODAY'S OOTD", fill="#FFFFFF", font=font_section)
+        draw.text((50, section_y), "TODAY'S OOTD", fill="#FFFFFF", font=font_section)
         
         # Outfit Items
         font_item_label = get_font(20)
         font_item_name = get_font(24)
-        
-        y_offset = 340
         items = [
             ("TOP", top.get("name", "Unknown Top"), top.get("brand", "Unknown Brand"), top.get("color", "Unknown")),
             ("BOTTOM", bottom.get("name", "Unknown Bottom"), bottom.get("brand", "Unknown Brand"), bottom.get("color", "Unknown")),
@@ -583,30 +593,37 @@ def draw_ootd_card(weather_str, top, bottom, belt, output_path):
 
 def execute_style_check(api_key, tg_token, wa_creds, job, target_date=None):
     if target_date is None:
-        target_date = datetime.now(ZoneInfo("America/Chicago"))
+        target_date = datetime.now(TIMEZONE)
         
     print(f"Running Daily Style Check for target date: {target_date.strftime('%Y-%m-%d')}...")
     
-    weather_str = "Unknown weather"
-    weather_urls = [
-        "https://wttr.in/Bentonville+AR?format=%l:+%c+%t+%w",
-        "http://wttr.in/Bentonville+AR?format=%l:+%c+%t+%w"
-    ]
-    for w_url in weather_urls:
-        try:
-            req = urllib.request.Request(
-                w_url,
-                headers={"User-Agent": "curl/7.79.1"}
-            )
-            with urllib.request.urlopen(req, timeout=10) as response:
-                content = response.read().decode("utf-8", errors="ignore").strip()
-                if content and not content.startswith("<") and "502" not in content and "504" not in content:
-                    weather_str = content
-                    break
-        except Exception as e:
-            print(f"Error fetching weather from {w_url}: {e}")
-        
-    broad_weather, weather_advice = get_broad_weather(weather_str)
+    winter_mode = is_winter_month(target_date)
+    if winter_mode:
+        print("❄️ Winter mode active (Dec–Feb): skipping weather component since daily wear includes a jacket.")
+        weather_str = None
+        broad_weather = None
+        weather_advice = None
+    else:
+        weather_str = "Unknown weather"
+        weather_urls = [
+            "https://wttr.in/Bentonville+AR?format=%l:+%c+%t+%w",
+            "http://wttr.in/Bentonville+AR?format=%l:+%c+%t+%w"
+        ]
+        for w_url in weather_urls:
+            try:
+                req = urllib.request.Request(
+                    w_url,
+                    headers={"User-Agent": "curl/7.79.1"}
+                )
+                with urllib.request.urlopen(req, timeout=10) as response:
+                    content = response.read().decode("utf-8", errors="ignore").strip()
+                    if content and not content.startswith("<") and "502" not in content and "504" not in content:
+                        weather_str = content
+                        break
+            except Exception as e:
+                print(f"Error fetching weather from {w_url}: {e}")
+            
+        broad_weather, weather_advice = get_broad_weather(weather_str)
     
     history = load_style_history()
     
@@ -753,13 +770,47 @@ def execute_style_check(api_key, tg_token, wa_creds, job, target_date=None):
     else:
         deals_format_prompt = "\n🛍️ **Deals**: No deals today (deals are sent on Fridays)"
 
-    prompt = f"""You are the Daily Style Check Agent, a personal wardrobe stylist.
-Your task is to recommend a great outfit combination (OOTD) for the user today based on the weather, their wardrobe inventory, and style history.{deals_section_prompt}
-
-Current Weather:
+    if winter_mode:
+        task_intro = (
+            "Your task is to recommend a great outfit combination (OOTD) for the user today based on their "
+            f"wardrobe inventory and style history (winter mode: weather is excluded because daily wear includes a jacket).{deals_section_prompt}"
+        )
+        weather_context_prompt = """Seasonal Context (Winter Mode):
+- Weather is intentionally excluded during winter months because the user wears a jacket daily over their outfit.
+- Focus on style, color contrast, clean layering under a winter jacket, and wardrobe rotation variety rather than outdoor temperature."""
+        rule_3_prompt = (
+            "3. **WINTER JACKET LAYERING**: Ignore outdoor temperature since the user wears a winter jacket daily. "
+            "Choose freely across the full available inventory to maximize variety, clean layering, and color contrast."
+        )
+        pick_instruction = (
+            "Please recommend a complete outfit combination from the provided available wardrobe inventory "
+            "(choose strictly from items in the list above) that looks sharp and layers cleanly under a daily winter jacket."
+        )
+        output_format_prompt = f"👔 **OOTD**: [Outfit description with item names/brands]{deals_format_prompt}"
+    else:
+        task_intro = (
+            "Your task is to recommend a great outfit combination (OOTD) for the user today based on the weather, "
+            f"their wardrobe inventory, and style history.{deals_section_prompt}"
+        )
+        weather_context_prompt = f"""Current Weather:
 - Raw weather data: {weather_str}
 - Broad category: {broad_weather}
-- Styling Advice: {weather_advice}
+- Styling Advice: {weather_advice}"""
+        rule_3_prompt = (
+            "3. **REDUCE WEATHER OVER-OPTIMIZATION**: Treat the weather category as a loose guide. If it is hot, simply avoid heavy sweaters or long sleeves; "
+            "you do not need to choose the same short-sleeve polo shirt every hot day. Choose from a wide range of shirts, t-shirts, and light tops to ensure variety. "
+            "Rotate through colors (emerald, sapphire, ruby, slate, etc.) and styles."
+        )
+        pick_instruction = (
+            "Please recommend a complete outfit combination from the provided available wardrobe inventory "
+            "(choose strictly from items in the list above) that is suitable for today's weather category."
+        )
+        output_format_prompt = f"🌤️ **Weather**: {weather_str}\n👔 **OOTD**: [Outfit description with item names/brands]{deals_format_prompt}"
+
+    prompt = f"""You are the Daily Style Check Agent, a personal wardrobe stylist.
+{task_intro}
+
+{weather_context_prompt}
 
 User Wardrobe Profile:
 - Size: Tops L/M, bottoms 32-34W 32-34L.
@@ -771,17 +822,16 @@ Recent Style History (Last 30 Days):
 CRITICAL RULES FOR ROTATION AND VARIETY:
 1. **NO WEEKLY REPETITION**: You MUST NOT recommend any item that has been worn in the last 7 days. If a category (like belts) has limited choices, prioritize the item worn longest ago.
 2. **MONTHLY VARIETY**: Avoid repeating items that have been worn in the last 30 days. Prioritize items labeled "last_recommended: never" or with a low frequency ("times_recommended_last_30_days"). Do NOT repeat the exact same combination of top, bottom, and belt.
-3. **REDUCE WEATHER OVER-OPTIMIZATION**: Treat the weather category as a loose guide. If it is hot, simply avoid heavy sweaters or long sleeves; you do not need to choose the same short-sleeve polo shirt every hot day. Choose from a wide range of shirts, t-shirts, and light tops to ensure variety. Rotate through colors (emerald, sapphire, ruby, slate, etc.) and styles.
+{rule_3_prompt}
 
 Available Wardrobe Inventory (Pre-filtered to support rotation):
 {json.dumps(filtered_closet, indent=2)}
 
-Please recommend a complete outfit combination from the provided available wardrobe inventory (choose strictly from items in the list above) that is suitable for today's weather category.
+{pick_instruction}
 Explain your styling choice and why it works, and comment on the rotation choice (e.g., noting that this item hasn't been worn in a while).
 
 Format your output exactly as follows for Telegram/WhatsApp delivery:
-🌤️ **Weather**: {weather_str}
-👔 **OOTD**: [Outfit description with item names/brands]{deals_format_prompt}
+{output_format_prompt}
 
 Additionally, you MUST output the following two blocks at the very end of your response:
 
@@ -881,12 +931,17 @@ A photorealistic, high-quality, professional full-body portrait of a darkskinned
             print("Falling back to Pillow OOTD card card...")
             image_generated = draw_ootd_card(weather_str, ootd_json.get("top", {}), ootd_json.get("bottom", {}), ootd_json.get("belt", {}), image_path)
 
+        # Build photo caption (shared across Telegram and WhatsApp)
+        if winter_mode:
+            short_caption = "Style Check for today!"
+        else:
+            clean_weather = weather_str.replace("🌤️", "").replace("☀️", "").replace("🌧️", "").replace("❄️", "").replace("☁️", "").strip()
+            short_caption = f"Style Check for today! ({clean_weather})"
+
         # Send photo & text to Telegram
         image_sent_tg = False
         if tg_token:
             chat_id = job.get("delivery", {}).get("to", "8510312060")
-            clean_weather = weather_str.replace("🌤️", "").replace("☀️", "").replace("🌧️", "").replace("❄️", "").replace("☁️", "").strip()
-            short_caption = f"Style Check for today! ({clean_weather})"
             
             if image_generated:
                 res_photo = send_telegram_photo(tg_token, chat_id, image_path, short_caption)
@@ -1164,10 +1219,10 @@ def main():
         current_eval += timedelta(minutes=1)
 
     # Catch-up check for today if weekday style check was missed due to runner delays or temporary errors
-    today_local = now.astimezone(ZoneInfo("America/Chicago"))
+    today_local = now.astimezone(TIMEZONE)
     today_str = today_local.strftime("%Y-%m-%d")
     today_dow = today_local.weekday() # 0 = Monday, 4 = Friday
-    if 0 <= today_dow <= 4 and (today_local.hour > 5 or (today_local.hour == 5 and today_local.minute >= 42)):
+    if 0 <= today_dow <= 4 and (today_local.hour > 6 or (today_local.hour == 6 and today_local.minute >= 30)):
         for job in jobs:
             if not job.get("enabled", True):
                 continue

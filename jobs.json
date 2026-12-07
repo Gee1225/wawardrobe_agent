@@ -9,14 +9,14 @@
       "createdAtMs": 1772163301720,
       "updatedAtMs": 1784890100991,
       "schedule": {
-        "expr": "42 5 * * 1-5",
+        "expr": "30 6 * * 1-5",
         "kind": "cron",
         "tz": "America/Chicago"
       },
       "sessionTarget": "isolated",
       "wakeMode": "now",
       "payload": {
-        "message": "Good morning! Time for your daily style check.\n\n1. **Read Inventory:** Load `closet.json` to see what I currently own.\n2. **Read Deals:** Load `latest_clothing_deals.md` (if it exists) to get the deals that were found yesterday evening.\n3. **Check Weather:** Use the `exec` tool to run: `curl -s \"wttr.in/Bentonville+AR?format=%l:+%c+%t+%w\"`\n4. **Outfit Pick:** Recommend the best combination from my `closet.json` for today's weather. Explain why.\n5. **Format Output:** Output a final summary containing the 🌤️ Weather, the 👔 OOTD, and the 🛍️ Deals (copied from the file). This output will be automatically sent to my Telegram.",
+        "message": "Good morning! Time for your daily style check.\n\n1. **Read Inventory:** Load `closet.json` to see what I currently own.\n2. **Read Deals:** Load `latest_clothing_deals.md` (if it exists) to get the deals that were found yesterday evening.\n3. **Check Weather (Non-Winter Only):** Outside winter months (Dec–Feb), use the `exec` tool to run: `curl -s \"wttr.in/Bentonville+AR?format=%l:+%c+%t+%w\"`. During winter months, skip weather since daily wear includes a jacket.\n4. **Outfit Pick:** Recommend the best combination from my `closet.json` (layered under a jacket in winter, or suited to today's weather otherwise). Explain why.\n5. **Format Output:** Output a final summary containing the 👔 OOTD, the 🛍️ Deals (copied from the file), and the 🌤️ Weather outside winter months. This output will be automatically sent to my Telegram.",
         "kind": "agentTurn"
       },
       "delivery": {

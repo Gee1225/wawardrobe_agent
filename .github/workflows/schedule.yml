@@ -2,8 +2,17 @@ name: Run Wardrobe Scheduler
 
 on:
   schedule:
-    # Run every 30 minutes
-    - cron: '*/30 * * * *'
+    # Daily Style Check at 06:30 AM Central Time (Mon-Fri), using off-peak minutes (:31 + :47 backup)
+    # to avoid GitHub Actions :00/:30 queue spikes.
+    # CDT (UTC-5, Mar-Nov): 06:31 AM & 06:47 AM CDT
+    - cron: '31 11 * * 1-5'
+    - cron: '47 11 * * 1-5'
+    # CST (UTC-6, Nov-Mar): 06:31 AM & 06:47 AM CST
+    - cron: '31 12 * * 1-5'
+    - cron: '47 12 * * 1-5'
+    # Evening Deal Hunter on Thursday at 08:00 PM Central Time (Fri 01:07 UTC in CDT / Fri 02:07 UTC in CST)
+    - cron: '7 1 * * 5'
+    - cron: '7 2 * * 5'
   workflow_dispatch:
     inputs:
       force_style_check:
@@ -12,26 +21,54 @@ on:
         type: boolean
         default: false
 
+concurrency:
+  group: wardrobe-scheduler
+  cancel-in-progress: false
+
 jobs:
   run-scheduler:
     runs-on: ubuntu-latest
     steps:
+      - name: Check Central Time DST
+        id: dst_check
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            echo "should_run=true" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          OFFSET=$(TZ="America/Chicago" date +%z)
+          case "${{ github.event.schedule }}" in
+            "31 11 * * 1-5"|"47 11 * * 1-5"|"7 1 * * 5")
+              [ "$OFFSET" = "-0500" ] && echo "should_run=true" >> "$GITHUB_OUTPUT" || echo "should_run=false" >> "$GITHUB_OUTPUT"
+              ;;
+            "31 12 * * 1-5"|"47 12 * * 1-5"|"7 2 * * 5")
+              [ "$OFFSET" = "-0600" ] && echo "should_run=true" >> "$GITHUB_OUTPUT" || echo "should_run=false" >> "$GITHUB_OUTPUT"
+              ;;
+            *)
+              echo "should_run=true" >> "$GITHUB_OUTPUT"
+              ;;
+          esac
+
       - name: Checkout Code
+        if: steps.dst_check.outputs.should_run == 'true'
         uses: actions/checkout@v4
         with:
           token: ${{ secrets.GITHUB_TOKEN }}
 
       - name: Set up Python
+        if: steps.dst_check.outputs.should_run == 'true'
         uses: actions/setup-python@v5
         with:
           python-version: '3.10'
 
       - name: Install Dependencies
+        if: steps.dst_check.outputs.should_run == 'true'
         run: |
           python -m pip install --upgrade pip
           pip install requests pillow
 
       - name: Run Scheduler
+        if: steps.dst_check.outputs.should_run == 'true'
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
@@ -46,6 +83,7 @@ jobs:
           fi
 
       - name: Commit Run State and Deals
+        if: steps.dst_check.outputs.should_run == 'true'
         run: |
           git config --global user.name "GitHub Actions Bot"
           git config --global user.email "actions@github.com"
