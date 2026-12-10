@@ -1861,5 +1861,28 @@
         "color": "Brown"
       }
     }
+  },
+  {
+    "date": "2026-12-09",
+    "ootd": {
+      "top": {
+        "id": "zara-brown-sweater",
+        "brand": "Zara",
+        "name": "Polyester Brown Sweater",
+        "color": "Brown"
+      },
+      "bottom": {
+        "id": "ct-trc0270blk-32-34",
+        "brand": "Charles Tyrwhitt",
+        "name": "Ultimate Non-Iron Chinos",
+        "color": "Black"
+      },
+      "belt": {
+        "id": "bb-the-buckley-belt-cognac",
+        "brand": "Buckley Belts",
+        "name": "The Buckley Belt",
+        "color": "Cognac"
+      }
+    }
   }
 ]
