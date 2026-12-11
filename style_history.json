@@ -1907,5 +1907,28 @@
         "color": "Brown"
       }
     }
+  },
+  {
+    "date": "2026-12-11",
+    "ootd": {
+      "top": {
+        "id": "ct-fon2665pnk16h5s-16.5-35",
+        "brand": "Charles Tyrwhitt",
+        "name": "SF Pink Non-Iron Twill Puppytooth Shirt",
+        "color": "Pink"
+      },
+      "bottom": {
+        "id": "ct-trc0279tpe-34-32",
+        "brand": "Charles Tyrwhitt",
+        "name": "SF Taupe Ultimate Non-Iron Chinos",
+        "color": "Taupe"
+      },
+      "belt": {
+        "id": "buckley-belt-cognac",
+        "brand": "Buckley Belts",
+        "name": "The Buckley Belt",
+        "color": "Cognac"
+      }
+    }
   }
 ]
