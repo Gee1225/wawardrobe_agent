@@ -1,44 +1,38 @@
 # Evening Deal Hunter: Handpicked Sales & Style Matches
 
-Good evening! As your personal deal hunter, I've curated the top current sale picks from **J.Crew, Banana Republic, Theory, and Suitsupply**. 
-
-Looking across your closet, you have an excellent foundation of everyday dress shirts (Charles Tyrwhitt, Jos. A. Bank) and core chinos. However, your tailored clothing and layering pieces are prime for an upgrade—specifically leaning into your signature **rich jewel tones (emerald, sapphire, ruby)** and **warm earth tones (tobacco, cognac)** with high contrast.
-
-Here are tonight's top 3 tailored deals matching your **Top size L/M** and **Bottom size 32-34W / 32-34L**.
+Good evening! Here are tonight’s top curated online sales tailored specifically to your size profile (**Tops: L/M, Bottoms: 32–34W x 32–34L**) and favorite color palette (rich jewel tones, high contrast, and warm earth tones).
 
 ---
 
-### 1. Suitsupply — Havana Fit Wool Blazer in Sapphire Blue
-* **Brand & Item**: Suitsupply Havana Fit Italian Wool Blazer (Sapphire Blue)
-* **Details**: Premium Pure Italian Wool, Unstructured / Natural Shoulder | Mid-tier luxury tailoring option starting around $498 (core collection value pricing).
-* **Link**: [Shop Suitsupply Jackets & Blazers](https://suitsupply.com/en-us/men/jackets/havana)
-* **Styling Insight**:
-  * **Size Match**: Fits your L/M top profile perfectly in a 40R/42R.
-  * **Color & Contrast**: The deep **sapphire blue** hits your jewel tone preference effortlessly and creates striking high contrast when layered over your existing *Thomas Stone White* (`thomas-stone-white`) or *Charles Tyrwhitt Lilac* (`ct-foa0015llc`) dress shirts.
-  * **Closet Synergy**: Pairs seamlessly with your *Charles Tyrwhitt Taupe Chinos* (`ct-trc0279tpe-34-32`) and your *Cognac Buckley Belt* (`bb-the-buckley-belt-cognac`).
+### 1. J.Crew — Tailoring & Knitwear Sale
+* **Brand & Sale**: J.Crew — Up to 50% Off Select Professional Styles & Sweaters
+* **Details / Price**: **40%–50% off** select Ludlow Blazers and Heritage Cashmere/Merino Sweaters (Prices range ~$88 – $198 after discount).
+* **Link**: [Shop J.Crew Men's Sale](https://www.jcrew.com/c/mens_category/suiting)
+* **Styling Insight**: 
+  * **Color Match**: Look for their **Emerald Green** cashmere crewnecks or **Deep Sapphire** Ludlow suit jackets. 
+  * **Wardrobe Fit**: You currently have an impressive collection of Charles Tyrwhitt dress shirts (pink, lilac, white/red print). Adding a J.Crew structured navy or forest-green Ludlow blazer immediately elevates these shirts from business casual to sharp, formal presentation attire.
 
 ---
 
-### 2. J.Crew — Heritage Cashmere Crewneck Sweater in Emerald or Ruby
-* **Brand & Item**: J.Crew Men's Heritage Cashmere Crewneck
-* **Details**: 100% Cashmere | Currently featured in J.Crew's Sale Event (Take up to 40-50% off select styles with current promo code).
-* **Link**: [Shop J.Crew Men's Sweaters Sale](https://www.jcrew.com/c/mens/categories/clothing/sweaters)
-* **Styling Insight**:
-  * **Size Match**: Medium/Large for a polished, office-ready slim fit.
-  * **Color & Contrast**: Offered in deep **emerald green** and **rich ruby**, filling a crucial sweater gap in your closet (which currently leans heavily on lighter neutrals like beige and slate).
-  * **Closet Synergy**: Wear this over your *Charles Tyrwhitt White & Red Print Shirt* (`ct-scs0115pnk`) or *Habit Checked Blue/White Shirt* (`habit-checked-blue-white`) with your *Lee Black Pants* (`lee-black-pants`) for a sharp, high-contrast business casual look.
+### 2. Banana Republic — Sale Event
+* **Brand & Sale**: Banana Republic — Extra 30% Off Sale & Clearance Items
+* **Details / Price**: **30%–40% off** markdown items including Italian Wool Trousers and Rapid Movement Chinos (Pants down to ~$45–$65, Blazers down to ~$120–$160).
+* **Link**: [Shop Banana Republic Men's Sale](https://bananarepublic.gap.com/browse/category.do?cid=1014757)
+* **Styling Insight**: 
+  * **Color Match**: Focus on **Warm Earth Tones**—specifically Cognac, Dark Olive, or Deep Terracotta.
+  * **Wardrobe Fit**: You have plenty of neutral light-gray and taupe chinos. A rich Cognac or Dark Olive Italian-wool trouser in **34W x 32L/34L** will provide a high-contrast anchor when paired with your crisp white or light blue dress shirts.
 
 ---
 
-### 3. Banana Republic — Signature Italian Wool Suit Jacket in Warm Tobacco
-* **Brand & Item**: Banana Republic Italian Wool Tailored Blazer / Suit Jacket
-* **Details**: Super 110s Italian Wool | Up to 40% off during BR's seasonal promotional event.
-* **Link**: [Shop Banana Republic Men's Blazers & Suit Jackets](https://bananarepublic.gap.com/browse/category.do?cid=32658)
-* **Styling Insight**:
-  * **Size Match**: Size 40R / 42R (Tops L/M).
-  * **Color & Contrast**: The **warm tobacco/chestnut** shade brings in the rich, warm earth tone palette you favor, offering a sophisticated alternative to standard navy blazers.
-  * **Closet Synergy**: Pulls together your *Charles Tyrwhitt Navy Chinos* (`ct-trc0291nav`) or *Dark Gray Flex Pants* (`flex-slim-dark-gray`) alongside your *Brown Buckley Belt* (`buckley-belt-brown`).
+### 3. Theory — Mid-Season Event
+* **Brand & Sale**: Theory — Up to 50% Off Luxury Essentials
+* **Details / Price**: **30%–50% off** premium outerwear, Precision Ponté Blazers, and Zaine Pants (Trousers ~$110, Blazers ~$245).
+* **Link**: [Shop Theory Men's Sale](https://www.theory.com/mens-sale/)
+* **Styling Insight**: 
+  * **Color Match**: **Midnight Sapphire** or **Deep Forest**.
+  * **Wardrobe Fit**: Theory’s *Zaine Pant* or *Precision Ponté* jacket in **Size L** offers a sleek, modern silhouette. Pairing a dark sapphire Theory blazer over your lighter Charles Tyrwhitt pattern shirts adds the subtle modern polish missing from your current jacket lineup.
 
 ---
 
-*Tip: Standard promotional pricing at J.Crew and Banana Republic updates nightly. If you'd like me to track specific size restocks for any item, let me know!*
+### 💡 Deal Hunter’s Recommendation
+Your closet is stacked with versatile, high-quality tops (Charles Tyrwhitt, Jos. A. Bank) and casual bottom rotators. To bridge the gap toward full professional readiness, prioritize **1 structured dark blazer (J.Crew Ludlow or Theory Ponté in Navy/Emerald)** and **1 warm-toned dress pant (Banana Republic Italian Wool in Olive/Cognac)**.

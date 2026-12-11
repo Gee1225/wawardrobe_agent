@@ -1884,5 +1884,28 @@
         "color": "Cognac"
       }
     }
+  },
+  {
+    "date": "2026-12-10",
+    "ootd": {
+      "top": {
+        "id": "ct-scs0115pnk-17-35",
+        "brand": "Charles Tyrwhitt",
+        "name": "Slim Fit White & Red Non-Iron Stretch Print Shirt",
+        "color": "White & Red"
+      },
+      "bottom": {
+        "id": "flex-slim-dark-gray",
+        "brand": "Unknown",
+        "name": "Slim Built-In Flex Five-Pocket Pants",
+        "color": "Dark Gray"
+      },
+      "belt": {
+        "id": "buckley-belt-brown",
+        "brand": "Buckley Belts",
+        "name": "The Buckley Belt",
+        "color": "Brown"
+      }
+    }
   }
 ]
