@@ -1953,5 +1953,28 @@
         "color": "Black"
       }
     }
+  },
+  {
+    "date": "2026-12-15",
+    "ootd": {
+      "top": {
+        "id": "josbank-jacquard-beige",
+        "brand": "Jos. A. Bank",
+        "name": "Tailored Fit Shirt Front Jacquard Sweater",
+        "color": "Cartouche Heather (Beige)"
+      },
+      "bottom": {
+        "id": "levi-signature-jeans",
+        "brand": "Levi Strauss & Co",
+        "name": "Signature Jeans",
+        "color": "Blue"
+      },
+      "belt": {
+        "id": "bb-the-buckley-belt-black",
+        "brand": "Buckley Belts",
+        "name": "The Buckley Belt",
+        "color": "Black"
+      }
+    }
   }
 ]
