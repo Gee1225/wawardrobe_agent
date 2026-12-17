@@ -1999,5 +1999,28 @@
         "color": "Black"
       }
     }
+  },
+  {
+    "date": "2026-12-17",
+    "ootd": {
+      "top": {
+        "id": "th-regular-fit-stretch-pine-multi-16.5-3637",
+        "brand": "Tommy Hilfiger",
+        "name": "Regular Fit Wrinkle Resistant Stretch Dress Shirt",
+        "color": "Pine Multi"
+      },
+      "bottom": {
+        "id": "ct-trc0270stn-32-34",
+        "brand": "Charles Tyrwhitt",
+        "name": "Ultimate Non-Iron Chinos",
+        "color": "Stone"
+      },
+      "belt": {
+        "id": "bb-the-buckley-belt-brown",
+        "brand": "Buckley Belts",
+        "name": "The Buckley Belt",
+        "color": "Brown"
+      }
+    }
   }
 ]
