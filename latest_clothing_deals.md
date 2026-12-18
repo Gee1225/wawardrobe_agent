@@ -1,38 +1,32 @@
-# Evening Deal Hunter: Handpicked Sales & Style Matches
+# Evening Deal Hunter: Hand-Picked Deals for Your Profile
 
-Good evening! Here are tonight’s top curated online sales tailored specifically to your size profile (**Tops: L/M, Bottoms: 32–34W x 32–34L**) and favorite color palette (rich jewel tones, high contrast, and warm earth tones).
-
----
-
-### 1. J.Crew — Tailoring & Knitwear Sale
-* **Brand & Sale**: J.Crew — Up to 50% Off Select Professional Styles & Sweaters
-* **Details / Price**: **40%–50% off** select Ludlow Blazers and Heritage Cashmere/Merino Sweaters (Prices range ~$88 – $198 after discount).
-* **Link**: [Shop J.Crew Men's Sale](https://www.jcrew.com/c/mens_category/suiting)
-* **Styling Insight**: 
-  * **Color Match**: Look for their **Emerald Green** cashmere crewnecks or **Deep Sapphire** Ludlow suit jackets. 
-  * **Wardrobe Fit**: You currently have an impressive collection of Charles Tyrwhitt dress shirts (pink, lilac, white/red print). Adding a J.Crew structured navy or forest-green Ludlow blazer immediately elevates these shirts from business casual to sharp, formal presentation attire.
+Here are tonight’s top deal highlights tailored specifically to your **L/M top** and **32–34W bottom** sizing, your **jewel tone & warm earth tone** palette, and your need to build out structured, elevated professional wardrobe staples.
 
 ---
 
-### 2. Banana Republic — Sale Event
-* **Brand & Sale**: Banana Republic — Extra 30% Off Sale & Clearance Items
-* **Details / Price**: **30%–40% off** markdown items including Italian Wool Trousers and Rapid Movement Chinos (Pants down to ~$45–$65, Blazers down to ~$120–$160).
-* **Link**: [Shop Banana Republic Men's Sale](https://bananarepublic.gap.com/browse/category.do?cid=1014757)
-* **Styling Insight**: 
-  * **Color Match**: Focus on **Warm Earth Tones**—specifically Cognac, Dark Olive, or Deep Terracotta.
-  * **Wardrobe Fit**: You have plenty of neutral light-gray and taupe chinos. A rich Cognac or Dark Olive Italian-wool trouser in **34W x 32L/34L** will provide a high-contrast anchor when paired with your crisp white or light blue dress shirts.
+### 1. J.Crew — Ludlow Slim-Fit Blazer in Wool-Blend or Cashmere Crewneck
+* **Brand & Item**: J.Crew — Ludlow Slim-Fit Italian Wool Blazer / Merino Wool-Cashmere Layering Sweaters
+* **Details**: Extra **40% to 50% off** select sale styles with promo code **`SHOPNOW`** (or seasonal sitewide promo). Blazers down to ~$198–$248 (originally $450+); knitwear starting around $49–$69.
+* **Link**: [J.Crew Men's Sale & Clearance](https://www.jcrew.com/m/mens/categories/clothing/sale)
+* **Styling Insight**: Your wardrobe currently has a strong foundation of patterned and solid dress shirts (Charles Tyrwhitt, Jos. A. Bank), but lacks structured, tailored blazers to elevate those shirts into true business-professional territory. A **Ludlow Blazer in Deep Sapphire Navy or Emerald** in Size L/40R pairs seamlessly over your pink, light blue, and white non-iron dress shirts, matched with your Charles Tyrwhitt Taupe or Stone Chinos (32–34W).
 
 ---
 
-### 3. Theory — Mid-Season Event
-* **Brand & Sale**: Theory — Up to 50% Off Luxury Essentials
-* **Details / Price**: **30%–50% off** premium outerwear, Precision Ponté Blazers, and Zaine Pants (Trousers ~$110, Blazers ~$245).
-* **Link**: [Shop Theory Men's Sale](https://www.theory.com/mens-sale/)
-* **Styling Insight**: 
-  * **Color Match**: **Midnight Sapphire** or **Deep Forest**.
-  * **Wardrobe Fit**: Theory’s *Zaine Pant* or *Precision Ponté* jacket in **Size L** offers a sleek, modern silhouette. Pairing a dark sapphire Theory blazer over your lighter Charles Tyrwhitt pattern shirts adds the subtle modern polish missing from your current jacket lineup.
+### 2. Banana Republic — Signature Italian Wool Suit Jacket & BR Traveler Chinos
+* **Brand & Item**: Banana Republic — Italian Wool Suit Jacket / Luxury Traveler Pants
+* **Details**: **40% off** full-priced purchase or extra **50% off** automatically applied at checkout on sale items. Signature tailored blazers starting around $210 (orig. $400).
+* **Link**: [Banana Republic Men's Sale](https://bananarepublic.gap.com/browse/category.do?cid=1014757)
+* **Styling Insight**: Banana Republic’s tailoring leans into **warm earth tones** (Cognac, Olive, Terracotta) and high-contrast dark neutrals. Adding an **Olive/Dark Brown Wool Blazer (Size L)** or **Rich Earth-Toned Traveler Chino (34x32)** bridges the gap between your casual pullovers (like your J.Crew Factory Quilted Quarter-Zip) and your strict business attire, giving you a sleek, modern professional profile.
 
 ---
 
-### 💡 Deal Hunter’s Recommendation
-Your closet is stacked with versatile, high-quality tops (Charles Tyrwhitt, Jos. A. Bank) and casual bottom rotators. To bridge the gap toward full professional readiness, prioritize **1 structured dark blazer (J.Crew Ludlow or Theory Ponté in Navy/Emerald)** and **1 warm-toned dress pant (Banana Republic Italian Wool in Olive/Cognac)**.
+### 3. Suitsupply — Havana Fit Hopsack Blazer (Sapphire or Forest Green)
+* **Brand & Item**: Suitsupply — Havana Fit Pure Wool / Linen-Wool Blazer
+* **Details**: Select seasonal tailored blazers and tailored trousers priced from **$399** with complimentary custom tailoring/hem adjustments in-store.
+* **Link**: [Suitsupply Men's Jackets & Blazers](https://suitsupply.com/en-us/men/jackets)
+* **Styling Insight**: Suitsupply’s **Havana Fit** is renowned for its unconstructed shoulder, tailored waist, and rich texture. A Havana jacket in a **rich jewel tone (Ruby, Sapphire, or Forest Green)** provides an immediate visual punch. It creates high contrast when layered over your crisp white or light blue CT dress shirts and dark navy/black chinos, instantly creating an effortlessly sharp look for client meetings or evening professional events.
+
+---
+
+### 💡 Deal Hunter's Strategy Tip for Tonight:
+Your current inventory is rich in dress shirts and casual tops, but light on **tailored outer layers (blazers/suit jackets)** and **deep-toned structured trousers**. Focus your budget on a rich Sapphire or Emerald blazer from J.Crew or Suitsupply first—it will unlock over 10+ new outfit combinations with the shirts and chinos you already own.
