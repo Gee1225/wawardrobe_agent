@@ -2022,5 +2022,28 @@
         "color": "Brown"
       }
     }
+  },
+  {
+    "date": "2026-12-18",
+    "ootd": {
+      "top": {
+        "id": "george-black-poked",
+        "brand": "George",
+        "name": "Black Poked Shirt",
+        "color": "Black"
+      },
+      "bottom": {
+        "id": "ct-trc0295lmn",
+        "brand": "Charles Tyrwhitt",
+        "name": "Ultimate Non-Iron Chinos",
+        "color": "Lemon"
+      },
+      "belt": {
+        "id": "buckley-belt-brown",
+        "brand": "Buckley Belts",
+        "name": "The Buckley Belt",
+        "color": "Brown"
+      }
+    }
   }
 ]
