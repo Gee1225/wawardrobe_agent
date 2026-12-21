@@ -2045,5 +2045,28 @@
         "color": "Brown"
       }
     }
+  },
+  {
+    "date": "2026-12-21",
+    "ootd": {
+      "top": {
+        "id": "jcrew-rugby-navy",
+        "brand": "J.Crew Factory",
+        "name": "Rugby Pullover Sweatshirt",
+        "color": "Navy"
+      },
+      "bottom": {
+        "id": "ct-trc0290afb-34-32",
+        "brand": "Charles Tyrwhitt",
+        "name": "Casual Stretch Chinos",
+        "color": "Airforce Blue"
+      },
+      "belt": {
+        "id": "buckley-belt-cognac",
+        "brand": "Buckley Belts",
+        "name": "The Buckley Belt",
+        "color": "Cognac"
+      }
+    }
   }
 ]
