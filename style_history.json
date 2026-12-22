@@ -2068,5 +2068,28 @@
         "color": "Cognac"
       }
     }
+  },
+  {
+    "date": "2026-12-22",
+    "ootd": {
+      "top": {
+        "id": "alfani-purple-slim",
+        "brand": "Alfani",
+        "name": "Purple Slim Fit Shirt",
+        "color": "Purple"
+      },
+      "bottom": {
+        "id": "ct-trc0274lgy",
+        "brand": "Charles Tyrwhitt",
+        "name": "SF Light Gray Ultimate Non-Iron Chinos",
+        "color": "Light Gray"
+      },
+      "belt": {
+        "id": "buckley-belt-black",
+        "brand": "Buckley Belts",
+        "name": "The Buckley Belt",
+        "color": "Black"
+      }
+    }
   }
 ]
