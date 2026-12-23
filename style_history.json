@@ -2091,5 +2091,28 @@
         "color": "Black"
       }
     }
+  },
+  {
+    "date": "2026-12-23",
+    "ootd": {
+      "top": {
+        "id": "ct-csr2134afb",
+        "brand": "Charles Tyrwhitt",
+        "name": "Textured Flannel Shirt",
+        "color": "Airforce Blue"
+      },
+      "bottom": {
+        "id": "lee-black-pants",
+        "brand": "Lee",
+        "name": "Black Pants",
+        "color": "Black"
+      },
+      "belt": {
+        "id": "bb-the-buckley-belt-cognac",
+        "brand": "Buckley Belts",
+        "name": "The Buckley Belt",
+        "color": "Cognac"
+      }
+    }
   }
 ]
