@@ -1,32 +1,29 @@
-# Evening Deal Hunter: Hand-Picked Deals for Your Profile
+# Evening Deal Hunter: Your Professional Style Edit
 
-Here are tonight’s top deal highlights tailored specifically to your **L/M top** and **32–34W bottom** sizing, your **jewel tone & warm earth tone** palette, and your need to build out structured, elevated professional wardrobe staples.
-
----
-
-### 1. J.Crew — Ludlow Slim-Fit Blazer in Wool-Blend or Cashmere Crewneck
-* **Brand & Item**: J.Crew — Ludlow Slim-Fit Italian Wool Blazer / Merino Wool-Cashmere Layering Sweaters
-* **Details**: Extra **40% to 50% off** select sale styles with promo code **`SHOPNOW`** (or seasonal sitewide promo). Blazers down to ~$198–$248 (originally $450+); knitwear starting around $49–$69.
-* **Link**: [J.Crew Men's Sale & Clearance](https://www.jcrew.com/m/mens/categories/clothing/sale)
-* **Styling Insight**: Your wardrobe currently has a strong foundation of patterned and solid dress shirts (Charles Tyrwhitt, Jos. A. Bank), but lacks structured, tailored blazers to elevate those shirts into true business-professional territory. A **Ludlow Blazer in Deep Sapphire Navy or Emerald** in Size L/40R pairs seamlessly over your pink, light blue, and white non-iron dress shirts, matched with your Charles Tyrwhitt Taupe or Stone Chinos (32–34W).
+Hello! I have scanned the latest sales for your preferred brands. Given your preference for rich jewel tones, high-contrast pieces, and your specific sizing (L/M, 32-34W/L), here are the top 3 picks to elevate your professional wardrobe.
 
 ---
 
-### 2. Banana Republic — Signature Italian Wool Suit Jacket & BR Traveler Chinos
-* **Brand & Item**: Banana Republic — Italian Wool Suit Jacket / Luxury Traveler Pants
-* **Details**: **40% off** full-priced purchase or extra **50% off** automatically applied at checkout on sale items. Signature tailored blazers starting around $210 (orig. $400).
-* **Link**: [Banana Republic Men's Sale](https://bananarepublic.gap.com/browse/category.do?cid=1014757)
-* **Styling Insight**: Banana Republic’s tailoring leans into **warm earth tones** (Cognac, Olive, Terracotta) and high-contrast dark neutrals. Adding an **Olive/Dark Brown Wool Blazer (Size L)** or **Rich Earth-Toned Traveler Chino (34x32)** bridges the gap between your casual pullovers (like your J.Crew Factory Quilted Quarter-Zip) and your strict business attire, giving you a sleek, modern professional profile.
+### 1. Banana Republic: The "Friends & Family" Transition Event
+*   **Details / Price**: Up to 40% off select professional styles, including premium merino wool knits and Italian wool trousers.
+*   **Link**: [Banana Republic Menswear Sale](https://bananarepublic.gap.com/browse/category.do?cid=26219)
+*   **Styling Insight**: Banana Republic excels at the "warm earth tones" you gravitate toward. Look for their **Merino Crew or V-neck sweaters in deep olive or espresso**. These will layer perfectly over your existing collection of light-colored dress shirts (like your white Thomas Stone or Magnify shirts) to create the high-contrast professional look you prefer. Your size (Large) is readily available in their tailored fits.
 
 ---
 
-### 3. Suitsupply — Havana Fit Hopsack Blazer (Sapphire or Forest Green)
-* **Brand & Item**: Suitsupply — Havana Fit Pure Wool / Linen-Wool Blazer
-* **Details**: Select seasonal tailored blazers and tailored trousers priced from **$399** with complimentary custom tailoring/hem adjustments in-store.
-* **Link**: [Suitsupply Men's Jackets & Blazers](https://suitsupply.com/en-us/men/jackets)
-* **Styling Insight**: Suitsupply’s **Havana Fit** is renowned for its unconstructed shoulder, tailored waist, and rich texture. A Havana jacket in a **rich jewel tone (Ruby, Sapphire, or Forest Green)** provides an immediate visual punch. It creates high contrast when layered over your crisp white or light blue CT dress shirts and dark navy/black chinos, instantly creating an effortlessly sharp look for client meetings or evening professional events.
+### 2. J.Crew: The Seasonal Refresh Sale
+*   **Details / Price**: Extra 50% off sale styles with code "SHOPSALE".
+*   **Link**: [J.Crew Men's Sale](https://www.jcrew.com/c/mens/sale)
+*   **Styling Insight**: This is the perfect time to add a "jewel tone" statement piece to your rotation. Search for their **English Cotton-Wool or Cashmere sweaters in Emerald or Sapphire**. Since you already own a navy rugby and a slate quilted pullover, adding a deep green or blue knit will provide a sophisticated, textured layering option for the office that maintains your preppy-professional aesthetic.
 
 ---
 
-### 💡 Deal Hunter's Strategy Tip for Tonight:
-Your current inventory is rich in dress shirts and casual tops, but light on **tailored outer layers (blazers/suit jackets)** and **deep-toned structured trousers**. Focus your budget on a rich Sapphire or Emerald blazer from J.Crew or Suitsupply first—it will unlock over 10+ new outfit combinations with the shirts and chinos you already own.
+### 3. Suitsupply: Seasonal Outlet / Clearance
+*   **Details / Price**: Up to 30-50% off select seasonal tailoring, including trousers in 32W/34L and professional shirts.
+*   **Link**: [Suitsupply Outlet](https://outlet.suitsupply.com/en-us/men)
+*   **Styling Insight**: Suitsupply is the gold standard for your size profile. I recommend scouting their **"Perennial" trousers in gray or navy wool**. Since you already own various chinos, upgrading to a pair of Italian wool dress trousers will significantly sharpen your professional silhouette. Their shirt selection often features the rich, saturated tones you favor, which will serve as a higher-quality alternative to your current rotation of casual button-downs.
+
+---
+
+### Pro-Tip for your Closet:
+You have a great foundation of blue-and-white checked shirts and light-colored basics. To maximize these deals, focus on **darker, solid-colored sweaters (Theory or J.Crew)** or **structured wool trousers (Suitsupply)**. These items will allow you to "mix and match" your existing inventory into 10+ new professional combinations without needing a full wardrobe overhaul.
