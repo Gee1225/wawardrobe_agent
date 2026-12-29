@@ -2183,5 +2183,28 @@
         "color": "Brown"
       }
     }
+  },
+  {
+    "date": "2026-12-29",
+    "ootd": {
+      "top": {
+        "id": "jcrew-thermal-green",
+        "brand": "J.Crew Factory",
+        "name": "Long-sleeve Thermal Crewneck Tee",
+        "color": "Smoke Teal (Green)"
+      },
+      "bottom": {
+        "id": "ct-trc0270stn-32w-34l",
+        "brand": "Charles Tyrwhitt",
+        "name": "Ultimate Non-Iron Chinos",
+        "color": "Stone"
+      },
+      "belt": {
+        "id": "buckley-belt-cognac",
+        "brand": "Buckley Belts",
+        "name": "The Buckley Belt",
+        "color": "Cognac"
+      }
+    }
   }
 ]
