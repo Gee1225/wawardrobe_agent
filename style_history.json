@@ -2206,5 +2206,28 @@
         "color": "Cognac"
       }
     }
+  },
+  {
+    "date": "2026-12-30",
+    "ootd": {
+      "top": {
+        "id": "josbank-pima-lightblue",
+        "brand": "Jos. A. Bank",
+        "name": "Tailored Fit Pima Cotton 1/4 Zip",
+        "color": "Light Blue"
+      },
+      "bottom": {
+        "id": "ct-trc0270blk-32w-34l",
+        "brand": "Charles Tyrwhitt",
+        "name": "Ultimate Non-Iron Chinos",
+        "color": "Black"
+      },
+      "belt": {
+        "id": "bb-the-buckley-belt-cognac",
+        "brand": "Buckley Belts",
+        "name": "The Buckley Belt",
+        "color": "Cognac"
+      }
+    }
   }
 ]
