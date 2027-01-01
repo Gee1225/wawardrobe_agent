@@ -2252,5 +2252,28 @@
         "color": "Black"
       }
     }
+  },
+  {
+    "date": "2027-01-01",
+    "ootd": {
+      "top": {
+        "id": "jab-jab5bej6h534-16_5x34_35",
+        "brand": "Jos. A. Bank",
+        "name": "Traveler\u00ae Collection Slim Fit Spread Collar Dress Shirt",
+        "color": "Light Orange"
+      },
+      "bottom": {
+        "id": "flex-slim-light-gray",
+        "brand": "Unknown",
+        "name": "Slim Built-In Flex Five-Pocket Pants",
+        "color": "Light Gray"
+      },
+      "belt": {
+        "id": "bb-the-buckley-belt-black",
+        "brand": "Buckley Belts",
+        "name": "The Buckley Belt",
+        "color": "Black"
+      }
+    }
   }
 ]
